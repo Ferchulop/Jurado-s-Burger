@@ -48,7 +48,7 @@ Para mí, escribir buen código no es solo que funcione, sino que sea entendible
 
 ---
 ## Testing & Distribución:
-La app ha pasado por un proceso completo de QA y está disponible en **TestFlight** para testing en dispositivos reales. He gestionado el ciclo completo de distribución: desde la configuración de certificados y permisos hasta la subida a App Store Connect, priorizando validación de UX y comportamiento en producción.
+La app ha pasado por un proceso completo de QA y está disponible en **TestFlight** para testing en dispositivos reales. He gestionado el ciclo completo de distribución: desde la configuración de certificados y permisos hasta la subida a **App Store Connect**, priorizando validación de UX y comportamiento en producción.
 
 > *Actualmente en beta abierta. Disponible para recruiters/empresas bajo solicitud.*
 
